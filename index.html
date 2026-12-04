@@ -78,7 +78,7 @@
     <h1>Dry Cargo Signal Terminal</h1>
     <div class="sub">Shipping economics desk &mdash; Stopford framework</div>
   </div>
-  <div class="updated" id="updatedAt"><!--STATUS_START-->LIVE FEED &middot; UPDATED 03 Dec 2026 04:18 UTC<br><span style="color:#3b6d11">GMAIL OK (2)</span> &middot; RSS 4/4 &middot; BRENT FAIL (kept last) &middot; 49 new &middot; 19 signal / 61 noise (7d)<!--STATUS_END--><br><span class="reviewed">Analyst notes: 19 Aug 2026 &middot; Brent: auto (EIA)</span></div>
+  <div class="updated" id="updatedAt"><!--STATUS_START-->LIVE FEED &middot; UPDATED 04 Dec 2026 05:33 UTC<br><span style="color:#3b6d11">GMAIL OK (3)</span> &middot; RSS 4/4 &middot; BRENT FAIL (kept last) &middot; 46 new &middot; 23 signal / 57 noise (7d)<!--STATUS_END--><br><span class="reviewed">Analyst notes: 19 Aug 2026 &middot; Brent: auto (EIA)</span></div>
 </header>
 
 <nav>
@@ -351,6 +351,607 @@
 /*SIGNALS_START*/
 let ARTICLES=[
  {
+  "t": "African shipowner in talks to add container vessel as fleet expands",
+  "src": "TradeWinds",
+  "via": "rss",
+  "d": "04 Dec 2026",
+  "ts": "2026-12-03T23:03+00:00",
+  "url": "https://www.tradewindsnews.com/containers/african-shipowner-in-talks-to-add-container-vessel-as-fleet-expands/2-1-2083739",
+  "sig": 1,
+  "s": 5,
+  "cat": "cost",
+  "tags": [
+   "COST",
+   "RULE-BASED",
+   "VERIFY"
+  ],
+  "why": "\u003cb>Mechanism:\u003c/b> Chokepoint disruption reroutes voyages and absorbs capacity without any ship leaving the fleet. CHECK DIRECTION — reopening reverses this and expands effective supply. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
+ },
+ {
+  "t": "Seacon Shipping fixes Chinese kamsarmax newbuilding for five years",
+  "src": "TradeWinds",
+  "via": "rss",
+  "d": "04 Dec 2026",
+  "ts": "2026-12-03T23:01+00:00",
+  "url": "https://www.tradewindsnews.com/bulkers/seacon-shipping-fixes-chinese-kamsarmax-newbuilding-for-five-years/2-1-2083800",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Shadow Fleet Tankers Divert Around Great Britain to Avoid the English Channel",
+  "src": "Hellenic",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T22:00+00:00",
+  "url": "https://www.hellenicshippingnews.com/shadow-fleet-tankers-divert-around-great-britain-to-avoid-the-english-channel/",
+  "sig": 1,
+  "s": 3,
+  "cat": "supply",
+  "tags": [
+   "SUPPLY",
+   "RULE-BASED",
+   "VERIFY"
+  ],
+  "why": "\u003cb>Mechanism:\u003c/b> Tonnage removed from compliant trade. Shrinks the available pool. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
+ },
+ {
+  "t": "ENGINE: Americas Bunker Fuel Availability Outlook",
+  "src": "Hellenic",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T22:00+00:00",
+  "url": "https://www.hellenicshippingnews.com/engine-americas-bunker-fuel-availability-outlook-129/",
+  "sig": 1,
+  "s": 3,
+  "cat": "cost",
+  "tags": [
+   "COST",
+   "RULE-BASED",
+   "VERIFY"
+  ],
+  "why": "\u003cb>Mechanism:\u003c/b> Fuel scarcity or cost spike changes optimal steaming speed and forces earlier stems. Slower fleet, less effective supply. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
+ },
+ {
+  "t": "Baltic Dry Index Hits Over 2-Month High",
+  "src": "Hellenic",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T22:00+00:00",
+  "url": "https://www.hellenicshippingnews.com/baltic-dry-index-hits-over-2-month-high/",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "The Institute of Chartered Shipbrokers (ICS) Greek Branch: “World in flux: Where Next In Shipping”",
+  "src": "Hellenic",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T22:00+00:00",
+  "url": "https://www.hellenicshippingnews.com/the-institute-of-chartered-shipbrokers-ics-greek-branch-world-in-flux-where-next-in-shipping/",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "NO-CAPACITY-PATH",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — no capacity path.\u003c/b> Technology or vendor announcement. Adds, removes and immobilises exactly zero ships."
+ },
+ {
+  "t": "Diana Shipping Inc. Announces Time Charter Contract for m/v Newport News with Glencore",
+  "src": "Hellenic",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T22:00+00:00",
+  "url": "https://www.hellenicshippingnews.com/diana-shipping-inc-announces-time-charter-contract-for-m-v-newport-news-with-glencore/",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "EU force boards suspected Russian ‘shadow fleet’ ship in Arabian Sea",
+  "src": "Hellenic",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T22:00+00:00",
+  "url": "https://www.hellenicshippingnews.com/eu-force-boards-suspected-russian-shadow-fleet-ship-in-arabian-sea/",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Petredec Adds Two Class-Leading Ethylene Carriers to Fortitude Fleet",
+  "src": "Hellenic",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T22:00+00:00",
+  "url": "https://www.hellenicshippingnews.com/petredec-adds-two-class-leading-ethylene-carriers-to-fortitude-fleet/",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Peninsula Launches Physical Operations in Walvis Bay, Namibia",
+  "src": "Hellenic",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T22:00+00:00",
+  "url": "https://www.hellenicshippingnews.com/peninsula-launches-physical-operations-in-walvis-bay-namibia/",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "NO-CAPACITY-PATH",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — no capacity path.\u003c/b> Technology or vendor announcement. Adds, removes and immobilises exactly zero ships."
+ },
+ {
+  "t": "International launches Intershield 8163, combining proven ice abrasion performance with simplified application",
+  "src": "Hellenic",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T22:00+00:00",
+  "url": "https://www.hellenicshippingnews.com/international-launches-intershield-8163-combining-proven-ice-abrasion-performance-with-simplified-application/",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "NO-CAPACITY-PATH",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — no capacity path.\u003c/b> Technology or vendor announcement. Adds, removes and immobilises exactly zero ships."
+ },
+ {
+  "t": "The Commodity View: Oil stabilises, while diesel, iron ore and metals fall",
+  "src": "Hellenic",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T22:00+00:00",
+  "url": "https://www.hellenicshippingnews.com/the-commodity-view-oil-stabilises-while-diesel-iron-ore-and-metals-fall/",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Open-hatch bulker capacity set to double",
+  "src": "Splash247",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T20:00+00:00",
+  "url": "https://splash247.com/open-hatch-bulker-capacity-set-to-double/",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Dec 3, 2026 : High Prices Even Sellers Are Worried",
+  "src": "LNG Global",
+  "via": "email",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T18:13+00:00",
+  "url": "https://www.google.com/search?q=%22Dec+3%2C+2026+%3A+High+Prices+Even+Sellers+Are+Worried%22+LNG+Global",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Natural Gas Prices Are So High That Even Sellers Are Worried — Bloomberg",
+  "src": "LNG Global",
+  "via": "email",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T18:13+00:00",
+  "url": "https://www.google.com/search?q=%22Natural+Gas+Prices+Are+So+High+That+Even+Sellers+Are+Worried+%E2%80%94+Bloomberg%22+LNG+Global",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "“People Are Willing to Accept the Iranian Traffic System.”– Lloyd’s List Intelligence — gCaptain",
+  "src": "LNG Global",
+  "via": "email",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T18:13+00:00",
+  "url": "https://www.google.com/search?q=%22%E2%80%9CPeople+Are+Willing+to+Accept+the+Iranian+Traffic+System.%E2%80%9D%E2%80%93+Lloyd%E2%80%99s+List+Intelligence+%E2%80%94+gCaptain%22+LNG+Global",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "EU to replace mandatory gas storage targets with new supply obligations — CE Energy News",
+  "src": "LNG Global",
+  "via": "email",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T18:13+00:00",
+  "url": "https://www.google.com/search?q=%22EU+to+replace+mandatory+gas+storage+targets+with+new+supply+obligations+%E2%80%94+CE+Energy+News%22+LNG+Global",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Developing Themes Nov 29 – Dec 3, 2026",
+  "src": "LNG Global",
+  "via": "email",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T18:13+00:00",
+  "url": "https://www.google.com/search?q=%22Developing+Themes+Nov+29+%E2%80%93+Dec+3%2C+2026%22+LNG+Global",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Brussels spells out insurance rules for blacklisted vessels",
+  "src": "Splash247",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T14:38+00:00",
+  "url": "https://splash247.com/brussels-spells-out-insurance-rules-for-blacklisted-vessels/",
+  "sig": 1,
+  "s": 3,
+  "cat": "supply",
+  "tags": [
+   "SUPPLY",
+   "RULE-BASED",
+   "VERIFY"
+  ],
+  "why": "\u003cb>Mechanism:\u003c/b> Tonnage removed from compliant trade. Shrinks the available pool. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
+ },
+ {
+  "t": "Transpacific rates keep falling despite fresh tariff front-loading hopes",
+  "src": "TradeWinds",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T14:37+00:00",
+  "url": "https://www.tradewindsnews.com/containers/transpacific-rates-keep-falling-despite-fresh-tariff-front-loading-hopes/2-1-2083758",
+  "sig": 1,
+  "s": -4,
+  "cat": "demand",
+  "tags": [
+   "DEMAND",
+   "RULE-BASED",
+   "VERIFY"
+  ],
+  "why": "\u003cb>Mechanism:\u003c/b> Trade restriction removes or reroutes cargo. Check direction — a reroute can lengthen voyages and add tonne-miles. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
+ },
+ {
+  "t": "Peter Dohle linked to seventh newbuilding at Chinese shipyard",
+  "src": "TradeWinds",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T13:14+00:00",
+  "url": "https://www.tradewindsnews.com/containers/peter-dohle-linked-to-seventh-newbuilding-at-chinese-shipyard/2-1-2083576",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Containers lost after crew loosened lashings at sea to save time",
+  "src": "TradeWinds",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T13:08+00:00",
+  "url": "https://www.tradewindsnews.com/casualties/containers-lost-after-crew-loosened-lashings-at-sea-to-save-time/2-1-2083530",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Streetwise: Diana Shipping’s salty striker eyes Zlatan Ibrahimovic position after stepping back",
+  "src": "TradeWinds",
+  "via": "email",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T12:46+00:00",
+  "url": "https://www.google.com/search?q=%22Streetwise%3A+Diana+Shipping%E2%80%99s+salty+striker+eyes+Zlatan+Ibrahimovic+position+after+stepping+back%22+TradeWinds",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "A New York hedge fund has teamed up with two investors in KNOT Offshore Partners to demand change at the shuttle tanker company.",
+  "src": "TradeWinds",
+  "via": "email",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T12:46+00:00",
+  "url": "https://www.google.com/search?q=%22A+New+York+hedge+fund+has+teamed+up+with+two+investors+in+KNOT+Offshore+Partners+to+demand+change+at+the+shuttle+tanker+company.%22+TradeWinds",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "NO-CAPACITY-PATH",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — no capacity path.\u003c/b> Commercial partnership. Announces intent, not tonnage."
+ },
+ {
+  "t": "London-listed shipowner Tufton Assets has a new backer in the shape of Liontrust Asset Management.",
+  "src": "TradeWinds",
+  "via": "email",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T12:46+00:00",
+  "url": "https://www.google.com/search?q=%22London-listed+shipowner+Tufton+Assets+has+a+new+backer+in+the+shape+of+Liontrust+Asset+Management.%22+TradeWinds",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "The founding Hansson family has again increased its ownership in Nordic American Tankers.",
+  "src": "TradeWinds",
+  "via": "email",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T12:46+00:00",
+  "url": "https://www.google.com/search?q=%22The+founding+Hansson+family+has+again+increased+its+ownership+in+Nordic+American+Tankers.%22+TradeWinds",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Ten seafarers stuck on grounded Ukrainian grain ship off Turkey",
+  "src": "TradeWinds",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T12:08+00:00",
+  "url": "https://www.tradewindsnews.com/casualties/ten-seafarers-stuck-on-grounded-ukrainian-grain-ship-off-turkey/2-1-2083572",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SINGLE-EVENT",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — single event.\u003c/b> Single-vessel incident. Reclassifies only if it repeats or closes a route for days."
+ },
+ {
+  "t": "Premuda breaks 15-year newbuilding hiatus with first order in China",
+  "src": "TradeWinds",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T11:54+00:00",
+  "url": "https://www.tradewindsnews.com/tankers/premuda-breaks-15-year-newbuilding-hiatus-with-first-order-in-china/2-1-2078434",
+  "sig": 1,
+  "s": -4,
+  "cat": "supply",
+  "tags": [
+   "SUPPLY",
+   "RULE-BASED",
+   "VERIFY"
+  ],
+  "why": "\u003cb>Mechanism:\u003c/b> New bulker tonnage contracted. Adds to a fleet already carrying an elevated orderbook; delivery typically two to three years out. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
+ },
+ {
+  "t": "Moral conflicts and operating obstacles: Intertanko tackles the return of dark fleet ships to the mainstream",
+  "src": "TradeWinds",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T10:50+00:00",
+  "url": "https://www.tradewindsnews.com/tankers/moral-conflicts-and-operating-obstacles-intertanko-tackles-the-return-of-dark-fleet-ships-to-the-mainstream/2-1-2083418",
+  "sig": 1,
+  "s": 3,
+  "cat": "supply",
+  "tags": [
+   "SUPPLY",
+   "RULE-BASED",
+   "VERIFY"
+  ],
+  "why": "\u003cb>Mechanism:\u003c/b> Tonnage removed from compliant trade. Shrinks the available pool. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
+ },
+ {
+  "t": "Ismini Panagiotidi bulker company goes for share buyback after turning a profit",
+  "src": "TradeWinds",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T10:41+00:00",
+  "url": "https://www.tradewindsnews.com/bulkers/ismini-panagiotidi-bulker-company-goes-for-share-buyback-after-turning-a-profit/2-1-2083444",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "High markets, low normality: Bulker operator Danbulk’s crazy first year",
+  "src": "TradeWinds",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T10:30+00:00",
+  "url": "https://www.tradewindsnews.com/bulkers/high-markets-low-normality-bulker-operator-danbulk-s-crazy-first-year/2-1-2076611",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Purus fixes out newbuilding to Norwegian operator DeepOcean",
+  "src": "TradeWinds",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T08:34+00:00",
+  "url": "https://www.tradewindsnews.com/offshore/purus-fixes-out-newbuilding-to-norwegian-operator-deepocean/2-1-2083351",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Gulf maritime security incidents hit 150",
+  "src": "Splash247",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T08:30+00:00",
+  "url": "https://splash247.com/gulf-maritime-security-incidents-hit-150/",
+  "sig": 1,
+  "s": 5,
+  "cat": "cost",
+  "tags": [
+   "COST",
+   "RULE-BASED",
+   "VERIFY"
+  ],
+  "why": "\u003cb>Mechanism:\u003c/b> Chokepoint disruption reroutes voyages and absorbs capacity without any ship leaving the fleet. CHECK DIRECTION — reopening reverses this and expands effective supply. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
+ },
+ {
+  "t": "DNB sees growth and geopolitical shelter in Cetus Maritime",
+  "src": "TradeWinds",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T07:35+00:00",
+  "url": "https://www.tradewindsnews.com/bulkers/dnb-sees-growth-and-geopolitical-shelter-in-cetus-maritime/2-1-2083308",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "QatarEnergy LNG carriers set to pass in re-pioneering of Red Sea routing",
+  "src": "TradeWinds",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T06:56+00:00",
+  "url": "https://www.tradewindsnews.com/gas/qatarenergy-lng-carriers-set-to-pass-in-re-pioneering-of-red-sea-routing/2-1-2083287",
+  "sig": 1,
+  "s": 5,
+  "cat": "cost",
+  "tags": [
+   "COST",
+   "RULE-BASED",
+   "VERIFY"
+  ],
+  "why": "\u003cb>Mechanism:\u003c/b> Chokepoint disruption reroutes voyages and absorbs capacity without any ship leaving the fleet. CHECK DIRECTION — reopening reverses this and expands effective supply. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
+ },
+ {
+  "t": "Singapore Strait robbers strike again",
+  "src": "Splash247",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T06:28+00:00",
+  "url": "https://splash247.com/singapore-strait-robbers-strike-again/",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Geneva Dry: Cargill’s Jan Dieleman on taking AI beyond experimentation",
+  "src": "Splash247",
+  "via": "rss",
+  "d": "03 Dec 2026",
+  "ts": "2026-12-03T03:00+00:00",
+  "url": "https://splash247.com/geneva-dry-cargills-jan-dieleman-on-taking-ai-beyond-experimentation/",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "NO-CAPACITY-PATH",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — no capacity path.\u003c/b> Technology or vendor announcement. Adds, removes and immobilises exactly zero ships."
+ },
+ {
   "t": "Ship Recycling Markets Come Under Pressure",
   "src": "Hellenic",
   "via": "rss",
@@ -618,6 +1219,38 @@ let ARTICLES=[
   "d": "02 Dec 2026",
   "ts": "2026-12-02T18:28+00:00",
   "url": "https://www.google.com/search?q=%22Europe+took+about+77%25+of+record+US+exports+in+November%2C+9.%E2%80%A6%22+LNG+Global",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Top 10 for an LNG Equipment Supplier Nov 29–Dec 1, 2026",
+  "src": "LNG Global",
+  "via": "email",
+  "d": "02 Dec 2026",
+  "ts": "2026-12-02T18:28+00:00",
+  "url": "https://www.google.com/search?q=%22Top+10+for+an+LNG+Equipment+Supplier+Nov+29%E2%80%93Dec+1%2C+2026%22+LNG+Global",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "The five themes running through November's LNG and gas deals, read only from markers where a company or asset changes hands, or a…",
+  "src": "LNG Global",
+  "via": "email",
+  "d": "02 Dec 2026",
+  "ts": "2026-12-02T18:28+00:00",
+  "url": "https://www.google.com/search?q=%22The+five+themes+running+through+November%27s+LNG+and+gas+deals%2C+read+only+from+markers+where+a+company+or+asset+changes+hands%2C+or+a%E2%80%A6%22+LNG+Global",
   "sig": 0,
   "s": 0,
   "cat": "noise",
@@ -1019,635 +1652,6 @@ let ARTICLES=[
    "VERIFY"
   ],
   "why": "\u003cb>Mechanism:\u003c/b> Chokepoint disruption reroutes voyages and absorbs capacity without any ship leaving the fleet. CHECK DIRECTION — reopening reverses this and expands effective supply. Fuel scarcity or cost spike changes optimal steaming speed and forces earlier stems. Slower fleet, less effective supply. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
- },
- {
-  "t": "Newbuilding Orders Remained Strong, While Bulkers In High Demand in the S&P Market",
-  "src": "Hellenic",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T22:00+00:00",
-  "url": "https://www.hellenicshippingnews.com/newbuilding-orders-remained-strong-while-bulkers-in-high-demand-in-the-sp-market/",
-  "sig": 1,
-  "s": -4,
-  "cat": "supply",
-  "tags": [
-   "SUPPLY",
-   "RULE-BASED",
-   "VERIFY"
-  ],
-  "why": "\u003cb>Mechanism:\u003c/b> New bulker tonnage contracted. Adds to a fleet already carrying an elevated orderbook; delivery typically two to three years out. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
- },
- {
-  "t": "MABUX: Bunker Market Could Trend Downwards in December",
-  "src": "Hellenic",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T22:00+00:00",
-  "url": "https://www.hellenicshippingnews.com/mabux-bunker-market-could-trend-downwards-in-december/",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "IMO green bunker prospects diminish, with Net-Zero Framework facing more delays",
-  "src": "Hellenic",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T22:00+00:00",
-  "url": "https://www.hellenicshippingnews.com/imo-green-bunker-prospects-diminish-with-net-zero-framework-facing-more-delays/",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "A Greek gamble launched Korea’s shipbuilding rise. Athens’ envoy now hopes Seoul bets on his nation’s maritime revival",
-  "src": "Hellenic",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T22:00+00:00",
-  "url": "https://www.hellenicshippingnews.com/a-greek-gamble-launched-koreas-shipbuilding-rise-athens-envoy-now-hopes-seoul-bets-on-his-nations-maritime-revival/",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "NO-CAPACITY-PATH",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — no capacity path.\u003c/b> Technology or vendor announcement. Adds, removes and immobilises exactly zero ships."
- },
- {
-  "t": "Anglo American completes sale of steelmaking coal business for up to US$3.9 billion",
-  "src": "Hellenic",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T22:00+00:00",
-  "url": "https://www.hellenicshippingnews.com/anglo-american-completes-sale-of-steelmaking-coal-business-for-up-to-us3-9-billion/",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "What Russian diesel? No deliveries expected after last US-bound MR tanker changes course",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T20:58+00:00",
-  "url": "https://www.tradewindsnews.com/tankers/what-russian-diesel-no-deliveries-expected-after-last-us-bound-mr-tanker-changes-course/2-1-2082436",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Dec 1, 2026 : QatarEnergy deal with India",
-  "src": "LNG Global",
-  "via": "email",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T18:19+00:00",
-  "url": "https://www.google.com/search?q=%22Dec+1%2C+2026+%3A+QatarEnergy+deal+with+India%22+LNG+Global",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "QatarEnergy signs long-term LNG supply deal with India in expansion push — The National",
-  "src": "LNG Global",
-  "via": "email",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T18:19+00:00",
-  "url": "https://www.google.com/search?q=%22QatarEnergy+signs+long-term+LNG+supply+deal+with+India+in+expansion+push+%E2%80%94+The+National%22+LNG+Global",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "US LNG exports reach record as Europe draws cargoes from Asia — Reuters",
-  "src": "LNG Global",
-  "via": "email",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T18:19+00:00",
-  "url": "https://www.google.com/search?q=%22US+LNG+exports+reach+record+as+Europe+draws+cargoes+from+Asia+%E2%80%94+Reuters%22+LNG+Global",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "U.S. Department of Energy (DOE) authorized a 15.45% increase in exports at Cheniere Energy’s Corpus Christi Liquefaction (CCL) facility in Texas — U.S. Department of…",
-  "src": "LNG Global",
-  "via": "email",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T18:19+00:00",
-  "url": "https://www.google.com/search?q=%22U.S.+Department+of+Energy+%28DOE%29+authorized+a+15.45%25+increase+in+exports+at+Cheniere+Energy%E2%80%99s+Corpus+Christi+Liquefaction+%28CCL%29+facility+in+Texas+%E2%80%94+U.S.+Department+of%E2%80%A6%22+LNG+Global",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Top 10 for an LNG Equipment Supplier Nov 29–Dec 1, 2026",
-  "src": "LNG Global",
-  "via": "email",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T18:19+00:00",
-  "url": "https://www.google.com/search?q=%22Top+10+for+an+LNG+Equipment+Supplier+Nov+29%E2%80%93Dec+1%2C+2026%22+LNG+Global",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "The five themes running through November's LNG and gas deals, read only from markers where a company or asset changes hands, or a…",
-  "src": "LNG Global",
-  "via": "email",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T18:19+00:00",
-  "url": "https://www.google.com/search?q=%22The+five+themes+running+through+November%27s+LNG+and+gas+deals%2C+read+only+from+markers+where+a+company+or+asset+changes+hands%2C+or+a%E2%80%A6%22+LNG+Global",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Top 10, for an LNG Originator: The Surplus Markers Nov 24–30, 2026",
-  "src": "LNG Global",
-  "via": "email",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T18:19+00:00",
-  "url": "https://www.google.com/search?q=%22Top+10%2C+for+an+LNG+Originator%3A+The+Surplus+Markers+Nov+24%E2%80%9330%2C+2026%22+LNG+Global",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Pyxis buys out boss’s kamsarmax stake in $6.7m deal",
-  "src": "Splash247",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T16:58+00:00",
-  "url": "https://splash247.com/pyxis-buys-out-bosss-kamsarmax-stake-in-6-7m-deal/",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Evalend switches yard as it expands newcastlemax orderbook in $160m deal",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T15:16+00:00",
-  "url": "https://www.tradewindsnews.com/shipyards/evalend-switches-yard-as-it-expands-newcastlemax-orderbook-in-160m-deal/2-1-2081790",
-  "sig": 1,
-  "s": -9,
-  "cat": "supply",
-  "tags": [
-   "SUPPLY",
-   "RULE-BASED",
-   "VERIFY"
-  ],
-  "why": "\u003cb>Mechanism:\u003c/b> Orderbook movement — the most reliable forward supply indicator. Fixes tonnage arriving years ahead regardless of what rates do next. New bulker tonnage contracted. Adds to a fleet already carrying an elevated orderbook; delivery typically two to three years out. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
- },
- {
-  "t": "Norway’s Azane orders three ammonia bunkering barges",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T14:00+00:00",
-  "url": "https://www.tradewindsnews.com/sustainability/norway-s-azane-orders-three-ammonia-bunkering-barges/2-1-2082282",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Sanctioned Russian ro-ro believed sunk in attack off Egypt’s coast",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T13:47+00:00",
-  "url": "https://www.tradewindsnews.com/bulkers/sanctioned-russian-ro-ro-believed-sunk-in-attack-off-egypt-s-coast/2-1-2082268",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Capesize spot rates winding down from likely last peak of the year",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T13:17+00:00",
-  "url": "https://www.tradewindsnews.com/bulkers/capesize-spot-rates-winding-down-from-likely-last-peak-of-the-year/2-1-2082147",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Three tankers ‘on fire’ after being struck in Strait of Hormuz, Iran claims",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T13:04+00:00",
-  "url": "https://www.tradewindsnews.com/tankers/three-tankers-on-fire-after-being-struck-in-strait-of-hormuz-iran-claims/2-1-2082242",
-  "sig": 1,
-  "s": 5,
-  "cat": "cost",
-  "tags": [
-   "COST",
-   "RULE-BASED",
-   "VERIFY"
-  ],
-  "why": "\u003cb>Mechanism:\u003c/b> Chokepoint disruption reroutes voyages and absorbs capacity without any ship leaving the fleet. CHECK DIRECTION — reopening reverses this and expands effective supply. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
- },
- {
-  "t": "Iranian blacklist forcing wary owners to double up on ship-to-ship transfers",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T12:49+00:00",
-  "url": "https://www.tradewindsnews.com/tankers/iranian-blacklist-forcing-wary-owners-to-double-up-on-ship-to-ship-transfers/2-1-2082031",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Heidmar’s Pankaj Khanna eyes slice of the tanker newbuilding trade in 2027",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T12:41+00:00",
-  "url": "https://www.tradewindsnews.com/tankers/heidmar-s-pankaj-khanna-eyes-slice-of-the-tanker-newbuilding-trade-in-2027/2-1-2082050",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Dead Norwegian-linked ships dragged into Middle East zombie fleet",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T11:51+00:00",
-  "url": "https://www.tradewindsnews.com/tankers/dead-norwegian-linked-ships-dragged-into-middle-east-zombie-fleet/2-1-2082064",
-  "sig": 1,
-  "s": 5,
-  "cat": "supply",
-  "tags": [
-   "SUPPLY",
-   "RULE-BASED",
-   "VERIFY"
-  ],
-  "why": "\u003cb>Mechanism:\u003c/b> Tonnage leaving the fleet. Demolition has been near zero, so any pickup matters more than most headlines — it is the mechanism that clears a surplus. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
- },
- {
-  "t": "Ningbo Ocean splashes $62m on extending container ship newbuilding series in China",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T11:24+00:00",
-  "url": "https://www.tradewindsnews.com/containers/ningbo-ocean-splashes-62m-on-extending-container-ship-newbuilding-series-in-china/2-1-2082118",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Greeks offload batch of bulkers to Asia in ‘sellers’ market’ for ageing tonnage",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T10:30+00:00",
-  "url": "https://www.tradewindsnews.com/bulkers/greeks-offload-batch-of-bulkers-to-asia-in-sellers-market-for-ageing-tonnage/2-1-2081907",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "UK judge orders delayed payout over VLCC seized in Strait of Hormuz",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T09:41+00:00",
-  "url": "https://www.tradewindsnews.com/tankers/uk-judge-orders-delayed-payout-over-vlcc-seized-in-strait-of-hormuz/2-1-2081977",
-  "sig": 1,
-  "s": 5,
-  "cat": "cost",
-  "tags": [
-   "COST",
-   "RULE-BASED",
-   "VERIFY"
-  ],
-  "why": "\u003cb>Mechanism:\u003c/b> Chokepoint disruption reroutes voyages and absorbs capacity without any ship leaving the fleet. CHECK DIRECTION — reopening reverses this and expands effective supply. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
- },
- {
-  "t": "Sanctioned suezmax grounds a year after being attacked in Black Sea",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T09:25+00:00",
-  "url": "https://www.tradewindsnews.com/tankers/sanctioned-suezmax-grounds-a-year-after-being-attacked-in-black-sea/2-1-2081916",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Safe Bulkers wins buy rating as Fearnley predicts firm market in 2027",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T09:08+00:00",
-  "url": "https://www.tradewindsnews.com/bulkers/safe-bulkers-wins-buy-rating-as-fearnley-predicts-firm-market-in-2027/2-1-2081898",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Eriksson takes over at Stena Bulk as Hanell moves on after nearly 30 years",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T09:05+00:00",
-  "url": "https://www.tradewindsnews.com/tankers/eriksson-takes-over-at-stena-bulk-as-hanell-moves-on-after-nearly-30-years/2-1-2081913",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Evangelos Pistiolis newbuild drive hits 25 tankers and counting",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T08:42+00:00",
-  "url": "https://www.tradewindsnews.com/tankers/evangelos-pistiolis-newbuild-drive-hits-25-tankers-and-counting/2-1-2075656",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Pyxis takes control of bulker part-owned by CEO as cash pile grows",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T08:15+00:00",
-  "url": "https://www.tradewindsnews.com/tankers/pyxis-takes-control-of-bulker-part-owned-by-ceo-as-cash-pile-grows/2-1-2081895",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Precious offloads veteran bulker ahead of new vessel acquisitions",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T08:07+00:00",
-  "url": "https://www.tradewindsnews.com/bulkers/precious-offloads-veteran-bulker-ahead-of-new-vessel-acquisitions/2-1-2081888",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "China Merchants plots seven-ship newcastlemax bulker order",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-12-01T07:46+00:00",
-  "url": "https://www.tradewindsnews.com/bulkers/china-merchants-plots-seven-ship-newcastlemax-bulker-order/2-1-2081874",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Kumiai Navigation orders VLGC newbuilding and forges long-term charter to AltaGas",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-11-30T23:00+00:00",
-  "url": "https://www.tradewindsnews.com/gas/kumiai-navigation-orders-vlgc-newbuilding-and-forges-long-term-charter-to-altagas/2-1-2081770",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Maersk order cements Hengli’s position as container shipbuilding powerhouse",
-  "src": "TradeWinds",
-  "via": "rss",
-  "d": "01 Dec 2026",
-  "ts": "2026-11-30T23:00+00:00",
-  "url": "https://www.tradewindsnews.com/containers/maersk-order-cements-hengli-s-position-as-container-shipbuilding-powerhouse/2-1-2080973",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Top 10 This Week: The Portfolio Seat Nov 22–27, 2026",
-  "src": "LNG Global",
-  "via": "email",
-  "d": "30 Nov 2026",
-  "ts": "2026-11-30T18:15+00:00",
-  "url": "https://www.google.com/search?q=%22Top+10+This+Week%3A+The+Portfolio+Seat+Nov+22%E2%80%9327%2C+2026%22+LNG+Global",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "What is this seat?",
-  "src": "LNG Global",
-  "via": "email",
-  "d": "30 Nov 2026",
-  "ts": "2026-11-30T18:15+00:00",
-  "url": "https://www.google.com/search?q=%22What+is+this+seat%3F%22+LNG+Global",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "What Is Building Momentum Nov 12–26, 2026",
-  "src": "LNG Global",
-  "via": "email",
-  "d": "30 Nov 2026",
-  "ts": "2026-11-30T18:15+00:00",
-  "url": "https://www.google.com/search?q=%22What+Is+Building+Momentum+Nov+12%E2%80%9326%2C+2026%22+LNG+Global",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Nov 30, 2026 : FID Argentina LNG",
-  "src": "LNG Global",
-  "via": "email",
-  "d": "30 Nov 2026",
-  "ts": "2026-11-30T18:15+00:00",
-  "url": "https://www.google.com/search?q=%22Nov+30%2C+2026+%3A+FID+Argentina+LNG%22+LNG+Global",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Eni, YPF and XRG announce the Final Investment Decision for Argentina LNG — Press Release",
-  "src": "LNG Global",
-  "via": "email",
-  "d": "30 Nov 2026",
-  "ts": "2026-11-30T18:15+00:00",
-  "url": "https://www.google.com/search?q=%22Eni%2C+YPF+and+XRG+announce+the+Final+Investment+Decision+for+Argentina+LNG+%E2%80%94+Press+Release%22+LNG+Global",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
  }
 ];
 /*SIGNALS_END*/
