@@ -78,7 +78,7 @@
     <h1>Dry Cargo Signal Terminal</h1>
     <div class="sub">Shipping economics desk &mdash; Stopford framework</div>
   </div>
-  <div class="updated" id="updatedAt"><!--STATUS_START-->LIVE FEED &middot; UPDATED 05 Dec 2026 13:44 UTC<br><span style="color:#3b6d11">GMAIL OK (2)</span> &middot; RSS 4/4 &middot; BRENT FAIL (kept last) &middot; 49 new &middot; 21 signal / 59 noise (7d)<!--STATUS_END--><br><span class="reviewed">Analyst notes: 19 Aug 2026 &middot; Brent: auto (EIA)</span></div>
+  <div class="updated" id="updatedAt"><!--STATUS_START-->LIVE FEED &middot; UPDATED 06 Dec 2026 13:56 UTC<br><span style="color:#3b6d11">GMAIL OK (1)</span> &middot; RSS 4/4 &middot; BRENT FAIL (kept last) &middot; 11 new &middot; 22 signal / 58 noise (7d)<!--STATUS_END--><br><span class="reviewed">Analyst notes: 19 Aug 2026 &middot; Brent: auto (EIA)</span></div>
 </header>
 
 <nav>
@@ -351,12 +351,45 @@
 /*SIGNALS_START*/
 let ARTICLES=[
  {
+  "t": "Your 2028 newbuilds will start their loan life without a known IMO carbon price",
+  "src": "Splash247",
+  "via": "rss",
+  "d": "06 Dec 2026",
+  "ts": "2026-12-06T12:41+00:00",
+  "url": "https://splash247.com/your-2028-newbuilds-will-start-their-loan-life-without-a-known-imo-carbon-price/",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
   "t": "Indian state-owned VLCC hit as Iran intensifies strikes beyond Hormuz",
   "src": "TradeWinds",
   "via": "rss",
   "d": "05 Dec 2026",
   "ts": "2026-12-05T09:35+00:00",
   "url": "https://www.tradewindsnews.com/casualties/indian-state-owned-vlcc-hit-as-iran-intensifies-strikes-beyond-hormuz/2-1-2084627",
+  "sig": 1,
+  "s": 5,
+  "cat": "cost",
+  "tags": [
+   "COST",
+   "RULE-BASED",
+   "VERIFY"
+  ],
+  "why": "\u003cb>Mechanism:\u003c/b> Chokepoint disruption reroutes voyages and absorbs capacity without any ship leaving the fleet. CHECK DIRECTION — reopening reverses this and expands effective supply. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
+ },
+ {
+  "t": "Indian state VLCC hit as Iran ramps up strikes in Fujairah STS transfer hub",
+  "src": "TradeWinds",
+  "via": "rss",
+  "d": "05 Dec 2026",
+  "ts": "2026-12-05T09:35+00:00",
+  "url": "https://www.tradewindsnews.com/casualties/indian-state-vlcc-hit-as-iran-ramps-up-strikes-in-fujairah-sts-transfer-hub/2-1-2084627",
   "sig": 1,
   "s": 5,
   "cat": "cost",
@@ -716,6 +749,22 @@ let ARTICLES=[
   "d": "04 Dec 2026",
   "ts": "2026-12-04T18:17+00:00",
   "url": "https://www.google.com/search?q=%22This+report+reads+the+past+five+days+of+LNG+markers+%28Nov+29+%E2%80%93+Dec+4%2C+2026%29+through+a+global+energy+merchant%3A+a+trading+house+that%E2%80%A6%22+LNG+Global",
+  "sig": 0,
+  "s": 0,
+  "cat": "noise",
+  "tags": [
+   "SUB-THRESHOLD",
+   "RULE-BASED"
+  ],
+  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
+ },
+ {
+  "t": "Developing Themes Nov 29 – Dec 3, 2026",
+  "src": "LNG Global",
+  "via": "email",
+  "d": "04 Dec 2026",
+  "ts": "2026-12-04T18:17+00:00",
+  "url": "https://www.google.com/search?q=%22Developing+Themes+Nov+29+%E2%80%93+Dec+3%2C+2026%22+LNG+Global",
   "sig": 0,
   "s": 0,
   "cat": "noise",
@@ -1278,22 +1327,6 @@ let ARTICLES=[
   "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
  },
  {
-  "t": "Developing Themes Nov 29 – Dec 3, 2026",
-  "src": "LNG Global",
-  "via": "email",
-  "d": "03 Dec 2026",
-  "ts": "2026-12-03T18:13+00:00",
-  "url": "https://www.google.com/search?q=%22Developing+Themes+Nov+29+%E2%80%93+Dec+3%2C+2026%22+LNG+Global",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
   "t": "Demand Signals November 26 – December 2, 2026",
   "src": "LNG Global",
   "via": "email",
@@ -1618,38 +1651,6 @@ let ARTICLES=[
    "VERIFY"
   ],
   "why": "\u003cb>Mechanism:\u003c/b> Chokepoint disruption reroutes voyages and absorbs capacity without any ship leaving the fleet. CHECK DIRECTION — reopening reverses this and expands effective supply. \u003cb>Matched by keyword, not understood — read the headline yourself.\u003c/b>"
- },
- {
-  "t": "Singapore Strait robbers strike again",
-  "src": "Splash247",
-  "via": "rss",
-  "d": "03 Dec 2026",
-  "ts": "2026-12-03T06:28+00:00",
-  "url": "https://splash247.com/singapore-strait-robbers-strike-again/",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "SUB-THRESHOLD",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — below threshold.\u003c/b> No supply, demand or effective-supply mechanism matched strongly enough to score."
- },
- {
-  "t": "Geneva Dry: Cargill’s Jan Dieleman on taking AI beyond experimentation",
-  "src": "Splash247",
-  "via": "rss",
-  "d": "03 Dec 2026",
-  "ts": "2026-12-03T03:00+00:00",
-  "url": "https://splash247.com/geneva-dry-cargills-jan-dieleman-on-taking-ai-beyond-experimentation/",
-  "sig": 0,
-  "s": 0,
-  "cat": "noise",
-  "tags": [
-   "NO-CAPACITY-PATH",
-   "RULE-BASED"
-  ],
-  "why": "\u003cb>Rejected — no capacity path.\u003c/b> Technology or vendor announcement. Adds, removes and immobilises exactly zero ships."
  }
 ];
 /*SIGNALS_END*/
